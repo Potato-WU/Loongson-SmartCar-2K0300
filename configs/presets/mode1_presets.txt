@@ -1,0 +1,114 @@
+//mode1(先左后右)（异侧）
+echo 84 > centerX
+echo 7.30 > crosswalkAsRedDelaySeconds
+echo 6.0 > crosswalkDisableAfterCrossSeconds
+
+echo 49 > foresee
+
+echo 0 > kd
+echo 0 > ki
+echo 272800 > kp
+
+echo 12 >speed
+
+echo 0.05 > obstacleClearRatio
+echo 1000 > obstacleCooldownSeconds
+echo 1 > obstacleEnable
+echo 1260000 > obstacleLeftPwm
+echo 0.25 > obstacleLeftSeconds
+echo 1680000 > obstacleRightPwm
+echo 0.22 > obstacleRightSeconds
+echo 5.97 > obstacleRightStartDelaySeconds
+echo 5.4 > obstacleStartDelaySeconds
+echo 0.10 > obstacleStartRatio
+
+echo 1 > crosswalkTimedStopLap2StartMode
+echo 3 > crosswalkStopDurationSeconds
+echo 1.35 > crosswalkTimedStopLap1Seconds
+echo 8.78 > crosswalkTimedStopLap2AfterCrossSeconds
+
+echo 0 > greenStraightSeconds
+
+echo 60 >destfps
+
+echo 8.4 > finishTimedStopDelaySeconds
+
+echo 2 > crosswalkStableFrames
+echo 1 > crosswalkAsRedEnable
+
+//mode1(先右后左)（易侧）
+echo 87 > centerX
+echo 7.16 > crosswalkAsRedDelaySeconds
+echo 6 > crosswalkDisableAfterCrossSeconds
+
+echo 57 > foresee
+
+echo 0 > kd
+echo 0 > ki
+echo 256800 > kp
+
+echo 12 >speed
+
+echo 0.05 > obstacleClearRatio
+echo 1000 > obstacleCooldownSeconds
+echo 1 > obstacleEnable
+echo 1760000 > obstacleLeftPwm
+echo 0.2 > obstacleLeftSeconds
+echo 1360000 > obstacleRightPwm
+echo 0.3 > obstacleRightSeconds
+echo 5.76 > obstacleRightStartDelaySeconds
+echo 5.32 > obstacleStartDelaySeconds
+echo 0.10 > obstacleStartRatio
+
+echo 1 > crosswalkTimedStopLap2StartMode
+echo 3 > crosswalkStopDurationSeconds
+echo 1.8 > crosswalkTimedStopLap1Seconds
+echo 12.27 > crosswalkTimedStopLap2AfterCrossSeconds
+
+echo 0 > greenStraightSeconds
+
+echo 60 >destfps
+
+echo 7.4 > finishTimedStopDelaySeconds
+
+echo 2 > crosswalkStableFrames
+echo 0 > crosswalkAsRedEnable
+
+
+//mode1（同侧）（echo 0 > obstacleEnable）
+echo 87 > centerX
+echo 7.16 > crosswalkAsRedDelaySeconds
+echo 7.0 > crosswalkDisableAfterCrossSeconds
+
+echo 56 > foresee
+
+echo 0 > kd
+echo 0 > ki
+echo 255800 > kp
+
+echo 12 >speed
+
+echo 0.05 > obstacleClearRatio
+echo 1000 > obstacleCooldownSeconds
+echo 0 > obstacleEnable
+echo 1270000 > obstacleLeftPwm
+echo 0.14 > obstacleLeftSeconds
+echo 1700000 > obstacleRightPwm
+echo 0.25 > obstacleRightSeconds
+echo 5.9 > obstacleRightStartDelaySeconds
+echo 5.4 > obstacleStartDelaySeconds
+echo 0.10 > obstacleStartRatio
+
+echo 1 > crosswalkTimedStopLap2StartMode
+echo 3 > crosswalkStopDurationSeconds
+echo 1.8 > crosswalkTimedStopLap1Seconds
+echo 12.27 > crosswalkTimedStopLap2AfterCrossSeconds
+
+echo 0.02 > greenStraightSeconds
+
+echo 60 >destfps
+
+echo 7.4 > finishTimedStopDelaySeconds
+
+echo 2 > crosswalkStableFrames
+echo 0 > crosswalkAsRedEnable

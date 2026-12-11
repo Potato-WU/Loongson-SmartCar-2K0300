@@ -1,0 +1,37 @@
+# Build and deploy outputs
+build/
+build_*/
+output/
+install/
+
+# External toolchain & OpenCV source (place locally before cross-building)
+toolchain/loongson-gnu-toolchain-*/
+opencv/
+
+# Compiled binaries, libraries, and archives
+*.o
+*.a
+*.so
+*.so.*
+*.exe
+*.out
+*.bin
+*.tar.gz
+*.tar.xz
+*.zip
+*.iso
+
+# Videos and runtime debug snapshots
+*.mp4
+*.mkv
+element_*_raw.jpg
+element_*_roi.jpg
+element_*_mask.jpg
+
+# IDE, Python cache, OS metadata
+.vscode/
+.cursor/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
